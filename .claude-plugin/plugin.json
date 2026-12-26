@@ -1,0 +1,13 @@
+{
+  "name": "huwri",
+  "version": "9.0.0",
+  "description": "A modular, voice-preserving writing toolkit with write, detect, edit, structure, and audit skills.",
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "editing",
+    "voice",
+    "editorial-audit",
+    "agent-skills"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "huwri-local",
+  "interface": {
+    "displayName": "Huwri"
+  },
+  "plugins": [
+    {
+      "name": "huwri",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
