@@ -1,0 +1,20 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "huwri",
+  "displayName": "Huwri — Human Writing",
+  "version": "9.0.0",
+  "description": "A modular, voice-preserving writing toolkit with write, detect, edit, structure, and audit skills.",
+  "suggestedPrompts": [
+    "Rewrite this in my voice using Huwri Write.",
+    "Scan this text for AI-writing patterns without rewriting it.",
+    "Review the structure and argument flow without changing the text."
+  ],
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "editing",
+    "voice",
+    "editorial-audit",
+    "agent-skills"
+  ]
+}
